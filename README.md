@@ -6,7 +6,7 @@
 
 A modern travel-discovery experience — small-group tours, filterable catalogue, MDX journal — built as a portfolio piece in Next.js 15, React 19, TypeScript, and Tailwind CSS v4.
 
-[Live demo](https://tourly.example.com) · [Architecture notes](./docs/ARCHITECTURE.md) · [Design decisions](./docs/DESIGN_DECISIONS.md)
+[Live demo](https://tourly-master-chi.vercel.app) · [Architecture notes](./docs/ARCHITECTURE.md) · [Design decisions](./docs/DESIGN_DECISIONS.md)
 
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
 ![React](https://img.shields.io/badge/React-19-149eca?logo=react)
