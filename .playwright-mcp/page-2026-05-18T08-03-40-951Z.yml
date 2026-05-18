@@ -1,0 +1,162 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=e4]:
+      - link "Tourly — home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e9]: tourly
+      - navigation "Primary" [ref=e10]:
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link "Home" [ref=e13] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e14]:
+            - link "Tours" [ref=e15] [cursor=pointer]:
+              - /url: /tours
+          - listitem [ref=e16]:
+            - link "Destinations" [ref=e17] [cursor=pointer]:
+              - /url: /#destinations
+          - listitem [ref=e18]:
+            - link "Journal" [ref=e19] [cursor=pointer]:
+              - /url: /journal
+          - listitem [ref=e20]:
+            - link "Wishlist" [ref=e21] [cursor=pointer]:
+              - /url: /wishlist
+          - listitem [ref=e22]:
+            - link "About" [ref=e23] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e24]:
+            - link "Contact" [ref=e25] [cursor=pointer]:
+              - /url: /contact
+      - generic [ref=e26]:
+        - link "Wishlist" [ref=e27] [cursor=pointer]:
+          - /url: /wishlist
+          - img [ref=e28]
+        - button "Switch to dark mode" [ref=e30]
+        - link "Book a trip" [ref=e32] [cursor=pointer]:
+          - /url: /tours
+  - main [ref=e33]:
+    - article [ref=e34]:
+      - generic [ref=e35]:
+        - link "All field notes" [ref=e36] [cursor=pointer]:
+          - /url: /journal
+          - img [ref=e37]
+          - text: All field notes
+        - generic [ref=e39]:
+          - paragraph [ref=e41]: Field notes · March 2026 · 7 min read
+          - heading "Patagonia in three weathers" [level=1] [ref=e42]
+          - paragraph [ref=e43]:
+            - text: People come back from the W-Trek with three different stories. The route is the same five days for everyone — the Las Torres viewpoint at dawn, the French Valley, the Grey Glacier, the long flat walk back along the lake. What differs is the
+            - strong [ref=e44]: weather
+            - text: ", and that turns out to be most of the trip."
+          - paragraph [ref=e45]: I've now guided this route in three very different conditions. Here's what each of them actually feels like, so you can pick the one you want — or at least know what you're walking into.
+          - heading "The blue one" [level=2] [ref=e46]
+          - paragraph [ref=e47]: This is the postcard. Wind under 30 km/h, sky clear from sunrise, the towers catch the first light at 6:14am and turn the colour of brick for about seven minutes. People at the viewpoint go quiet for those seven minutes and then everyone starts talking at once.
+          - paragraph [ref=e48]: The blue day asks very little of you. Layer for the cold (it's still close to freezing at the top) but you don't need waterproofs out of the bag. The pace is dictated by photography stops, not by survival. Most days in late January and early February look like this.
+          - blockquote [ref=e49]:
+            - paragraph [ref=e50]:
+              - text: "\"I came back from Patagonia and thought, that's it, hiking is solved. Then I went back in November and realised I'd just gotten lucky.\" —"
+              - emphasis [ref=e51]: Mariana, repeat guest
+          - paragraph [ref=e52]: The risk of the blue trip is that you under-pack. The forecast in summer is genuinely unstable; what looks like a calm morning at the refugio can be a 60 km/h gust at the French Valley col. Always carry the shell.
+          - heading "The wet one" [level=2] [ref=e53]
+          - paragraph [ref=e54]: The wet trip is the most common, and the most underrated. Patagonia gets something like 800mm of rain a year, most of it in the south-west, most of it sideways. A wet W-Trek is grey clouds dragging across the cuernos, the rivers running fast and brown, fewer photographs, more time inside the refugio with a hot drink.
+          - paragraph [ref=e55]: "Three things make a wet trip excellent:"
+          - list [ref=e56]:
+            - listitem [ref=e57]:
+              - strong [ref=e58]: A good waterproof shell.
+              - text: Not a packable emergency one — a proper hard shell with taped seams and a hood that doesn't blow back. Gore-Tex Pro or equivalent. The cheap option fails on day two.
+            - listitem [ref=e59]:
+              - strong [ref=e60]: Knowing the route is decoupled from the views.
+              - text: If you came for the photos, a wet trip is a disappointment. If you came for the walking, it's beautiful. The lenga forest under low cloud is one of the best things in the park, and almost no-one talks about it.
+            - listitem [ref=e61]:
+              - strong [ref=e62]: Refugio nights.
+              - text: The refugios are heated, dry, and serve excellent food. Coming in soaked and warming up over a glass of carmenère is its own reward.
+          - paragraph [ref=e63]: People who book wet trips on purpose are usually people who've already done the blue one.
+          - heading "The white one" [level=2] [ref=e64]
+          - paragraph [ref=e65]: "The third version is winter — May through September. We don't run the W-Trek as a guided trip in winter because the refugios mostly close, but I've walked sections of it then and it's a different country entirely. Lago Pehoé freezes at the edges. The cuernos turn entirely white and lose all their colour gradation. The wind is the consistent enemy: 40 km/h is normal, 80 km/h happens, and at 80 you don't walk, you wait."
+          - paragraph [ref=e66]:
+            - text: "Winter trips are for ski-tourers and the seriously experienced, with a guide who knows the area in those conditions and a flexible itinerary. I include this section mostly to say: if you"
+            - emphasis [ref=e67]: are
+            - text: that person, the white trip is the best of the three. The silence is unbelievable.
+          - heading "How to pick" [level=2] [ref=e68]
+          - paragraph [ref=e69]: "If you're trying to choose:"
+          - list [ref=e70]:
+            - listitem [ref=e71]:
+              - strong [ref=e72]: December–February
+              - text: for the highest chance of the blue trip. Book early; the refugios fill 6+ months out for these dates.
+            - listitem [ref=e73]:
+              - strong [ref=e74]: March or November
+              - text: for the wet trip and fewer people. Better photography even when overcast — softer light, less harsh contrast on the cuernos.
+            - listitem [ref=e75]:
+              - strong [ref=e76]: April–October
+              - text: only if you know what you're doing.
+          - paragraph [ref=e77]: "And in all three cases: bring the shell, the merino base layer, and a thermos. The thermos is non-negotiable. Wind drops the felt temperature 8°C below the reading on every walk, and a hot drink at the French Valley turnaround is better than any view."
+          - paragraph [ref=e78]: Walking the W-Trek is one of those experiences where the place is mostly out of your hands. You don't pick the weather. You pick the company, the equipment, and the attitude — and then you find out which trip you're on. All three are good.
+        - separator [ref=e79]
+        - generic [ref=e80]:
+          - paragraph [ref=e81]: Want to walk this route?
+          - paragraph [ref=e82]: The Patagonia W-Trek is part of our small-group catalogue.
+          - link "See the trip" [ref=e83] [cursor=pointer]:
+            - /url: /tours/patagonia-w-trek
+  - contentinfo [ref=e84]:
+    - generic [ref=e85]:
+      - generic [ref=e86]:
+        - link "Tourly — home" [ref=e87] [cursor=pointer]:
+          - /url: /
+          - img [ref=e88]
+          - generic [ref=e91]: tourly
+        - paragraph [ref=e92]: Tourly curates small-group journeys to lesser-known corners of the world. Browse hand-picked tours, build a wishlist, and start planning.
+        - list [ref=e93]:
+          - listitem [ref=e94]:
+            - link "Instagram" [ref=e95] [cursor=pointer]:
+              - /url: https://instagram.com/
+              - img [ref=e96]
+          - listitem [ref=e99]:
+            - link "Twitter" [ref=e100] [cursor=pointer]:
+              - /url: https://twitter.com/
+              - img [ref=e101]
+          - listitem [ref=e103]:
+            - link "YouTube" [ref=e104] [cursor=pointer]:
+              - /url: https://youtube.com/
+              - img [ref=e105]
+      - generic [ref=e108]:
+        - heading "Get in touch" [level=3] [ref=e109]
+        - list [ref=e110]:
+          - listitem [ref=e111]:
+            - img [ref=e112]
+            - link "+1 (555) 014-0190" [ref=e114] [cursor=pointer]:
+              - /url: tel:+1(555)014-0190
+          - listitem [ref=e115]:
+            - img [ref=e116]
+            - link "hello@tourly.example.com" [ref=e119] [cursor=pointer]:
+              - /url: mailto:hello@tourly.example.com
+          - listitem [ref=e120]:
+            - img [ref=e121]
+            - generic [ref=e124]: 3146 Koontz Lane, California
+      - generic [ref=e125]:
+        - heading "Field notes" [level=3] [ref=e126]
+        - paragraph [ref=e127]: One short letter a month. New trips, photo essays, no fluff.
+        - generic [ref=e128]:
+          - generic [ref=e129]:
+            - generic [ref=e130]: Email address
+            - textbox "Email address" [ref=e131]:
+              - /placeholder: you@somewhere.com
+            - button "Subscribe" [ref=e132]:
+              - img [ref=e133]
+          - status [ref=e136]: No spam. Unsubscribe anytime.
+    - generic [ref=e138]:
+      - paragraph [ref=e139]: © 2026 Tourly. Built by Nikhil Regula.
+      - list [ref=e140]:
+        - listitem [ref=e141]:
+          - link "Privacy" [ref=e142] [cursor=pointer]:
+            - /url: /privacy
+        - listitem [ref=e143]:
+          - link "Terms" [ref=e144] [cursor=pointer]:
+            - /url: /terms
+        - listitem [ref=e145]:
+          - link "FAQ" [ref=e146] [cursor=pointer]:
+            - /url: /contact
+  - button "Back to top":
+    - img

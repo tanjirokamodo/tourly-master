@@ -1,0 +1,187 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=e4]:
+      - link "Wayfare — home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e9]: wayfare
+      - navigation "Primary" [ref=e10]:
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link "Home" [ref=e13] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e14]:
+            - link "Tours" [ref=e15] [cursor=pointer]:
+              - /url: /tours
+          - listitem [ref=e16]:
+            - link "Destinations" [ref=e17] [cursor=pointer]:
+              - /url: /#destinations
+          - listitem [ref=e18]:
+            - link "Journal" [ref=e19] [cursor=pointer]:
+              - /url: /journal
+          - listitem [ref=e20]:
+            - link "About" [ref=e21] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e22]:
+            - link "Contact" [ref=e23] [cursor=pointer]:
+              - /url: /contact
+      - generic [ref=e24]:
+        - button "Switch to dark mode" [ref=e25]
+        - link "Book a trip" [ref=e27] [cursor=pointer]:
+          - /url: /tours
+  - main [ref=e28]:
+    - article [ref=e29]:
+      - generic [ref=e30]:
+        - img "Patagonia W-Trek" [ref=e31]
+        - generic [ref=e33]:
+          - link "All tours" [ref=e34] [cursor=pointer]:
+            - /url: /tours
+            - img [ref=e35]
+            - text: All tours
+          - generic [ref=e37]: South America · Chile
+          - heading "Patagonia W-Trek" [level=1] [ref=e38]
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - generic "Rated 4.8 out of 5" [ref=e42]:
+                - img [ref=e43]
+                - img [ref=e45]
+                - img [ref=e47]
+                - img [ref=e49]
+                - img [ref=e51]
+              - strong [ref=e53]: "4.8"
+              - generic [ref=e54]: (41 reviews)
+            - generic [ref=e55]:
+              - img [ref=e56]
+              - text: 6 days
+            - generic [ref=e59]:
+              - img [ref=e60]
+              - text: Max 8
+            - generic [ref=e65]:
+              - img [ref=e66]
+              - text: Challenging
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - region "The trip in short" [ref=e70]:
+            - heading "The trip in short" [level=2] [ref=e71]
+            - paragraph [ref=e72]: Five days hiking the iconic W-circuit in Torres del Paine, with refugio nights and a final morning at the towers.
+            - paragraph [ref=e73]: "The classic W-Trek done well: porter-supported so you carry only a daypack, with private guides who time the route around weather windows. Sunrise at the Torres viewpoint is the centrepiece; the French Valley and Grey Glacier are the bookends."
+          - region "Highlights" [ref=e74]:
+            - heading "Highlights" [level=2] [ref=e75]
+            - list [ref=e76]:
+              - listitem [ref=e77]:
+                - img [ref=e78]
+                - generic [ref=e80]: Sunrise at the Torres del Paine viewpoint
+              - listitem [ref=e81]:
+                - img [ref=e82]
+                - generic [ref=e84]: Porter-supported (daypack only)
+              - listitem [ref=e85]:
+                - img [ref=e86]
+                - generic [ref=e88]: Refugio + cabin nights, no camping
+              - listitem [ref=e89]:
+                - img [ref=e90]
+                - generic [ref=e92]: Glacier walk on Grey Glacier
+          - region "Gallery" [ref=e93]:
+            - heading "Gallery" [level=2] [ref=e94]
+            - generic [ref=e95]:
+              - img "Patagonia W-Trek — photo 1" [ref=e97]
+              - img "Patagonia W-Trek — photo 2" [ref=e99]
+              - img "Patagonia W-Trek — photo 3" [ref=e101]
+        - complementary [ref=e102]:
+          - generic [ref=e103]:
+            - paragraph [ref=e104]:
+              - generic [ref=e105]: $2,450
+              - text: / person
+            - paragraph [ref=e106]: All-inclusive · 60-day refund · Reschedule once free
+            - generic [ref=e107]:
+              - generic [ref=e108]:
+                - term [ref=e109]:
+                  - img [ref=e110]
+                  - text: Duration
+                - definition [ref=e113]: 6 days
+              - generic [ref=e114]:
+                - term [ref=e115]:
+                  - img [ref=e116]
+                  - text: Group size
+                - definition [ref=e121]: Max 8
+              - generic [ref=e122]:
+                - term [ref=e123]:
+                  - img [ref=e124]
+                  - text: Country
+                - definition [ref=e127]: Chile
+              - generic [ref=e128]:
+                - term [ref=e129]:
+                  - img [ref=e130]
+                  - text: Difficulty
+                - definition [ref=e132]: Challenging
+              - generic [ref=e133]:
+                - term [ref=e134]:
+                  - img [ref=e135]
+                  - text: Best months
+                - definition [ref=e137]: Nov, Dec, Jan, Feb, Mar
+            - generic [ref=e138]:
+              - link "Enquire about this trip" [ref=e139] [cursor=pointer]:
+                - /url: /contact
+              - link "Browse other tours" [ref=e140] [cursor=pointer]:
+                - /url: /tours
+  - contentinfo [ref=e141]:
+    - generic [ref=e142]:
+      - generic [ref=e143]:
+        - link "Wayfare — home" [ref=e144] [cursor=pointer]:
+          - /url: /
+          - img [ref=e145]
+          - generic [ref=e148]: wayfare
+        - paragraph [ref=e149]: Wayfare curates small-group journeys to lesser-known corners of the world. Browse hand-picked tours, build a wishlist, and start planning.
+        - list [ref=e150]:
+          - listitem [ref=e151]:
+            - link "Instagram" [ref=e152] [cursor=pointer]:
+              - /url: https://instagram.com/
+              - img [ref=e153]
+          - listitem [ref=e156]:
+            - link "Twitter" [ref=e157] [cursor=pointer]:
+              - /url: https://twitter.com/
+              - img [ref=e158]
+          - listitem [ref=e160]:
+            - link "YouTube" [ref=e161] [cursor=pointer]:
+              - /url: https://youtube.com/
+              - img [ref=e162]
+      - generic [ref=e165]:
+        - heading "Get in touch" [level=3] [ref=e166]
+        - list [ref=e167]:
+          - listitem [ref=e168]:
+            - img [ref=e169]
+            - link "+1 (555) 014-0190" [ref=e171] [cursor=pointer]:
+              - /url: tel:+1(555)014-0190
+          - listitem [ref=e172]:
+            - img [ref=e173]
+            - link "hello@wayfare.example.com" [ref=e176] [cursor=pointer]:
+              - /url: mailto:hello@wayfare.example.com
+          - listitem [ref=e177]:
+            - img [ref=e178]
+            - generic [ref=e181]: 3146 Koontz Lane, California
+      - generic [ref=e182]:
+        - heading "Field notes" [level=3] [ref=e183]
+        - paragraph [ref=e184]: One short letter a month. New trips, photo essays, no fluff.
+        - generic [ref=e185]:
+          - generic [ref=e186]:
+            - generic [ref=e187]: Email address
+            - textbox "Email address" [ref=e188]:
+              - /placeholder: you@somewhere.com
+            - button "Subscribe" [ref=e189]:
+              - img [ref=e190]
+          - status [ref=e193]: No spam. Unsubscribe anytime.
+    - generic [ref=e195]:
+      - paragraph [ref=e196]: © 2026 Wayfare. Built by Nikhil Regula.
+      - list [ref=e197]:
+        - listitem [ref=e198]:
+          - link "Privacy" [ref=e199] [cursor=pointer]:
+            - /url: /privacy
+        - listitem [ref=e200]:
+          - link "Terms" [ref=e201] [cursor=pointer]:
+            - /url: /terms
+        - listitem [ref=e202]:
+          - link "FAQ" [ref=e203] [cursor=pointer]:
+            - /url: /contact
+  - button "Back to top":
+    - img

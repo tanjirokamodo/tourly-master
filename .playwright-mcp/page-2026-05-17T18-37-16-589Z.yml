@@ -1,0 +1,422 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=e4]:
+      - link "Wayfare — home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e9]: wayfare
+      - generic [ref=e10]:
+        - button "Open menu" [expanded] [active] [ref=e11]:
+          - img [ref=e12]
+        - dialog "Site navigation" [ref=e510]:
+          - generic [ref=e511]:
+            - link "Wayfare — home" [ref=e512] [cursor=pointer]:
+              - /url: /
+              - img [ref=e513]
+              - generic [ref=e516]: wayfare
+            - button "Close menu" [ref=e517]:
+              - img [ref=e518]
+          - navigation "Mobile" [ref=e521]:
+            - list [ref=e522]:
+              - listitem [ref=e523]:
+                - link "Home" [ref=e524] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=e525]:
+                - link "Tours" [ref=e526] [cursor=pointer]:
+                  - /url: /tours
+              - listitem [ref=e527]:
+                - link "Destinations" [ref=e528] [cursor=pointer]:
+                  - /url: /#destinations
+              - listitem [ref=e529]:
+                - link "Journal" [ref=e530] [cursor=pointer]:
+                  - /url: /journal
+              - listitem [ref=e531]:
+                - link "About" [ref=e532] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e533]:
+                - link "Contact" [ref=e534] [cursor=pointer]:
+                  - /url: /contact
+          - generic [ref=e535]:
+            - button "Switch to dark mode" [ref=e536]:
+              - img [ref=e537]
+            - generic [ref=e539]: hello@wayfare.example.com
+  - main [ref=e13]:
+    - region "Find the trip you didn't know you were looking for." [ref=e14]:
+      - img [ref=e16]
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - img [ref=e22]
+          - text: Curated · Small groups · 28 countries
+        - heading "Find the trip you didn't know you were looking for." [level=1] [ref=e26]
+        - paragraph [ref=e27]: Wayfare curates small-group journeys to lesser-known corners of the world. Browse hand-picked tours, build a wishlist, and start planning — without the cruise-ship crush.
+        - generic [ref=e28]:
+          - link "Explore tours" [ref=e29] [cursor=pointer]:
+            - /url: /tours
+            - text: Explore tours
+            - img [ref=e30]
+          - link "How we plan trips" [ref=e32] [cursor=pointer]:
+            - /url: "#how"
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - term [ref=e35]: Tours
+            - definition [ref=e36]: 40+
+          - generic [ref=e37]:
+            - term [ref=e38]: Countries
+            - definition [ref=e39]: "28"
+          - generic [ref=e40]:
+            - term [ref=e41]: Avg rating
+            - definition [ref=e42]: 4.8★
+    - form "Quick tour search" [ref=e45]:
+      - generic [ref=e46]:
+        - img [ref=e48]
+        - generic [ref=e51]:
+          - generic [ref=e52]: Destination
+          - textbox "Destination" [ref=e53]:
+            - /placeholder: Patagonia, Kyoto…
+      - generic [ref=e54]:
+        - img [ref=e56]
+        - generic [ref=e61]:
+          - generic [ref=e62]: Travellers
+          - spinbutton "Travellers" [ref=e63]
+      - generic [ref=e64]:
+        - img [ref=e66]
+        - generic [ref=e68]:
+          - generic [ref=e69]: From
+          - textbox "From" [ref=e70]
+      - generic [ref=e71]:
+        - img [ref=e73]
+        - generic [ref=e75]:
+          - generic [ref=e76]: To
+          - textbox "To" [ref=e77]
+      - button "Search" [ref=e78]:
+        - img [ref=e79]
+        - text: Search
+    - generic [ref=e83]:
+      - generic [ref=e84]:
+        - paragraph [ref=e85]: Why Wayfare
+        - heading "Travel that earns its place on your calendar" [level=2] [ref=e86]
+        - paragraph [ref=e87]: We're a small team that plans trips the way we'd want one planned for us — slowly, locally, and with one eye on the things you'll actually remember.
+      - list [ref=e88]:
+        - listitem [ref=e89]:
+          - generic [ref=e90]:
+            - img [ref=e92]
+            - heading "Curated, not catalogued" [level=3] [ref=e95]
+            - paragraph [ref=e96]: Forty trips, hand-picked. We say no to a lot so the list stays meaningful.
+        - listitem [ref=e97]:
+          - generic [ref=e98]:
+            - img [ref=e100]
+            - heading "Local-led, always" [level=3] [ref=e105]
+            - paragraph [ref=e106]: Every itinerary is built with a guide who lives there. No parachuted experts.
+        - listitem [ref=e107]:
+          - generic [ref=e108]:
+            - img [ref=e110]
+            - heading "Slow on purpose" [level=3] [ref=e113]
+            - paragraph [ref=e114]: Smaller groups, longer lunches, fewer transit days. Time is the real luxury.
+        - listitem [ref=e115]:
+          - generic [ref=e116]:
+            - img [ref=e118]
+            - heading "Flexible by default" [level=3] [ref=e121]
+            - paragraph [ref=e122]: Full refund 60 days out. Reschedule once, free, up to 14 days before departure.
+    - generic [ref=e124]:
+      - generic [ref=e125]:
+        - paragraph [ref=e126]: Uncover places
+        - heading "Popular destinations" [level=2] [ref=e127]
+        - paragraph [ref=e128]: A starting point — not a shortlist. Each links into the catalogue with the matching tours pre-filtered.
+      - list [ref=e129]:
+        - listitem [ref=e130]:
+          - link "Santorini, Greece Rated 4.8 out of 5 4.8 Greece Santorini Whitewashed caldera villages, volcanic beaches, and assyrtiko vines clinging to ash soil." [ref=e131] [cursor=pointer]:
+            - /url: /tours?continent=&q=Santorini
+            - generic [ref=e132]:
+              - img "Santorini, Greece" [ref=e133]
+              - generic [ref=e135]:
+                - generic "Rated 4.8 out of 5" [ref=e137]:
+                  - img [ref=e138]
+                  - img [ref=e140]
+                  - img [ref=e142]
+                  - img [ref=e144]
+                  - img [ref=e146]
+                - generic [ref=e148]: "4.8"
+            - generic [ref=e149]:
+              - paragraph [ref=e150]: Greece
+              - heading "Santorini" [level=3] [ref=e151]
+              - paragraph [ref=e152]: Whitewashed caldera villages, volcanic beaches, and assyrtiko vines clinging to ash soil.
+        - listitem [ref=e153]:
+          - link "Dubai, UAE Rated 4.6 out of 5 4.6 UAE Dubai Skylines and desert silence, twenty minutes apart. Best paired with a slow dawn at the dunes." [ref=e154] [cursor=pointer]:
+            - /url: /tours?continent=&q=Dubai
+            - generic [ref=e155]:
+              - img "Dubai, UAE" [ref=e156]
+              - generic [ref=e158]:
+                - generic "Rated 4.6 out of 5" [ref=e160]:
+                  - img [ref=e161]
+                  - img [ref=e163]
+                  - img [ref=e165]
+                  - img [ref=e167]
+                  - img [ref=e169]
+                - generic [ref=e171]: "4.6"
+            - generic [ref=e172]:
+              - paragraph [ref=e173]: UAE
+              - heading "Dubai" [level=3] [ref=e174]
+              - paragraph [ref=e175]: Skylines and desert silence, twenty minutes apart. Best paired with a slow dawn at the dunes.
+        - listitem [ref=e176]:
+          - link "Kyoto, Japan Rated 4.9 out of 5 4.9 Japan Kyoto Temple gardens, kaiseki dinners, and walking the Higashiyama hills at first light." [ref=e177] [cursor=pointer]:
+            - /url: /tours?continent=&q=Kyoto
+            - generic [ref=e178]:
+              - img "Kyoto, Japan" [ref=e179]
+              - generic [ref=e181]:
+                - generic "Rated 4.9 out of 5" [ref=e183]:
+                  - img [ref=e184]
+                  - img [ref=e186]
+                  - img [ref=e188]
+                  - img [ref=e190]
+                  - img [ref=e192]
+                - generic [ref=e194]: "4.9"
+            - generic [ref=e195]:
+              - paragraph [ref=e196]: Japan
+              - heading "Kyoto" [level=3] [ref=e197]
+              - paragraph [ref=e198]: Temple gardens, kaiseki dinners, and walking the Higashiyama hills at first light.
+      - link "See all destinations" [ref=e200] [cursor=pointer]:
+        - /url: /tours
+    - generic [ref=e202]:
+      - generic [ref=e203]:
+        - paragraph [ref=e204]: Featured trips
+        - heading "Three to consider this season" [level=2] [ref=e205]
+      - list [ref=e206]:
+        - listitem [ref=e207]:
+          - article [ref=e208]:
+            - link "Maldives Atoll Escape Asia" [ref=e209] [cursor=pointer]:
+              - /url: /tours/maldives-atoll-escape
+              - img "Maldives Atoll Escape" [ref=e210]
+              - generic [ref=e211]: Asia
+            - generic [ref=e212]:
+              - generic [ref=e213]:
+                - generic "Rated 4.9 out of 5" [ref=e215]:
+                  - img [ref=e216]
+                  - img [ref=e218]
+                  - img [ref=e220]
+                  - img [ref=e222]
+                  - img [ref=e224]
+                - generic [ref=e226]: "4.9"
+                - generic [ref=e227]: ·
+                - generic [ref=e228]: 64 reviews
+              - heading "Maldives Atoll Escape" [level=3] [ref=e229]:
+                - link "Maldives Atoll Escape" [ref=e230] [cursor=pointer]:
+                  - /url: /tours/maldives-atoll-escape
+              - paragraph [ref=e231]: Drift between uninhabited atolls on a small-group catamaran with daily snorkel drops and bioluminescent night swims.
+              - list [ref=e232]:
+                - listitem [ref=e233]:
+                  - img [ref=e234]
+                  - text: 7D / 6N
+                - listitem [ref=e237]:
+                  - img [ref=e238]
+                  - text: max 10
+                - listitem [ref=e243]:
+                  - img [ref=e244]
+                  - text: Maldives
+              - generic [ref=e247]:
+                - paragraph [ref=e248]:
+                  - generic [ref=e249]: $1,980
+                  - text: / person
+                - link "View trip" [ref=e250] [cursor=pointer]:
+                  - /url: /tours/maldives-atoll-escape
+        - listitem [ref=e251]:
+          - article [ref=e252]:
+            - link "Patagonia W-Trek South America" [ref=e253] [cursor=pointer]:
+              - /url: /tours/patagonia-w-trek
+              - img "Patagonia W-Trek" [ref=e254]
+              - generic [ref=e255]: South America
+            - generic [ref=e256]:
+              - generic [ref=e257]:
+                - generic "Rated 4.8 out of 5" [ref=e259]:
+                  - img [ref=e260]
+                  - img [ref=e262]
+                  - img [ref=e264]
+                  - img [ref=e266]
+                  - img [ref=e268]
+                - generic [ref=e270]: "4.8"
+                - generic [ref=e271]: ·
+                - generic [ref=e272]: 41 reviews
+              - heading "Patagonia W-Trek" [level=3] [ref=e273]:
+                - link "Patagonia W-Trek" [ref=e274] [cursor=pointer]:
+                  - /url: /tours/patagonia-w-trek
+              - paragraph [ref=e275]: Five days hiking the iconic W-circuit in Torres del Paine, with refugio nights and a final morning at the towers.
+              - list [ref=e276]:
+                - listitem [ref=e277]:
+                  - img [ref=e278]
+                  - text: 6D / 5N
+                - listitem [ref=e281]:
+                  - img [ref=e282]
+                  - text: max 8
+                - listitem [ref=e287]:
+                  - img [ref=e288]
+                  - text: Chile
+              - generic [ref=e291]:
+                - paragraph [ref=e292]:
+                  - generic [ref=e293]: $2,450
+                  - text: / person
+                - link "View trip" [ref=e294] [cursor=pointer]:
+                  - /url: /tours/patagonia-w-trek
+        - listitem [ref=e295]:
+          - article [ref=e296]:
+            - link "Santorini Slow Week Europe" [ref=e297] [cursor=pointer]:
+              - /url: /tours/santorini-slow-week
+              - img "Santorini Slow Week" [ref=e298]
+              - generic [ref=e299]: Europe
+            - generic [ref=e300]:
+              - generic [ref=e301]:
+                - generic "Rated 4.7 out of 5" [ref=e303]:
+                  - img [ref=e304]
+                  - img [ref=e306]
+                  - img [ref=e308]
+                  - img [ref=e310]
+                  - img [ref=e312]
+                - generic [ref=e314]: "4.7"
+                - generic [ref=e315]: ·
+                - generic [ref=e316]: 88 reviews
+              - heading "Santorini Slow Week" [level=3] [ref=e317]:
+                - link "Santorini Slow Week" [ref=e318] [cursor=pointer]:
+                  - /url: /tours/santorini-slow-week
+              - paragraph [ref=e319]: A deliberately unhurried week on the caldera — wine, sea, and a base in Pyrgos rather than the cruise-ship crush of Oia.
+              - list [ref=e320]:
+                - listitem [ref=e321]:
+                  - img [ref=e322]
+                  - text: 5D / 4N
+                - listitem [ref=e325]:
+                  - img [ref=e326]
+                  - text: max 12
+                - listitem [ref=e331]:
+                  - img [ref=e332]
+                  - text: Greece
+              - generic [ref=e335]:
+                - paragraph [ref=e336]:
+                  - generic [ref=e337]: $1,720
+                  - text: / person
+                - link "View trip" [ref=e338] [cursor=pointer]:
+                  - /url: /tours/santorini-slow-week
+      - link "View all tours" [ref=e340] [cursor=pointer]:
+        - /url: /tours
+    - generic [ref=e342]:
+      - generic [ref=e343]:
+        - paragraph [ref=e344]: From the road
+        - heading "Photos from travellers" [level=2] [ref=e345]
+        - paragraph [ref=e346]: A rolling selection from the last twelve months — sent in by Wayfare travellers, posted with permission.
+      - generic [ref=e348]:
+        - figure [ref=e349]:
+          - img "Traveller silhouette at sunrise" [ref=e350]
+        - figure [ref=e352]:
+          - img "Snowy mountain road" [ref=e353]
+        - figure [ref=e355]:
+          - img "Cliffside village at golden hour" [ref=e356]
+        - figure [ref=e358]:
+          - img "Dunes meeting the sea" [ref=e359]
+        - figure [ref=e361]:
+          - img "Old town lantern street" [ref=e362]
+    - generic [ref=e365]:
+      - generic [ref=e366]:
+        - paragraph [ref=e367]: Word of mouth
+        - heading "What travellers say" [level=2] [ref=e368]
+      - generic [ref=e370]:
+        - figure "Maya Chen, Berlin" [ref=e371]:
+          - img [ref=e372]
+          - generic "Rated 5.0 out of 5" [ref=e376]:
+            - img [ref=e377]
+            - img [ref=e379]
+            - img [ref=e381]
+            - img [ref=e383]
+            - img [ref=e385]
+          - blockquote [ref=e387]: "\"I booked the Lofoten trip on impulse and it became the best week of the year. The guide knew exactly where the aurora would be — twice.\""
+          - generic [ref=e388]: Maya Chen, Berlin
+        - figure "Daniel Okafor, Lagos" [ref=e389]:
+          - img [ref=e390]
+          - generic "Rated 5.0 out of 5" [ref=e394]:
+            - img [ref=e395]
+            - img [ref=e397]
+            - img [ref=e399]
+            - img [ref=e401]
+            - img [ref=e403]
+          - blockquote [ref=e405]: "\"Patagonia was the hardest thing I've ever done and I'd do it again tomorrow. Porter support made the difference.\""
+          - generic [ref=e406]: Daniel Okafor, Lagos
+        - figure "Priya Anand, Bangalore" [ref=e407]:
+          - img [ref=e408]
+          - generic "Rated 5.0 out of 5" [ref=e412]:
+            - img [ref=e413]
+            - img [ref=e415]
+            - img [ref=e417]
+            - img [ref=e419]
+            - img [ref=e421]
+          - blockquote [ref=e423]: "\"The Atlas homestays were the trip. I'm still texting one of the families six months later.\""
+          - generic [ref=e424]: Priya Anand, Bangalore
+    - generic [ref=e427]:
+      - img [ref=e428]
+      - paragraph [ref=e430]: A short letter once a month
+      - heading "Ready when you are. Tell us where you've been daydreaming about." [level=2] [ref=e431]
+      - paragraph [ref=e432]: Send a one-line note. We'll reply within a day with a few tour ideas — no auto-responder, no pressure.
+      - generic [ref=e433]:
+        - link "Start a conversation" [ref=e434] [cursor=pointer]:
+          - /url: /contact
+        - link "Browse all tours" [ref=e435] [cursor=pointer]:
+          - /url: /tours
+  - contentinfo [ref=e436]:
+    - generic [ref=e437]:
+      - generic [ref=e438]:
+        - link "Wayfare — home" [ref=e439] [cursor=pointer]:
+          - /url: /
+          - img [ref=e440]
+          - generic [ref=e443]: wayfare
+        - paragraph [ref=e444]: Wayfare curates small-group journeys to lesser-known corners of the world. Browse hand-picked tours, build a wishlist, and start planning.
+        - list [ref=e445]:
+          - listitem [ref=e446]:
+            - link "Instagram" [ref=e447] [cursor=pointer]:
+              - /url: https://instagram.com/
+              - img [ref=e448]
+          - listitem [ref=e451]:
+            - link "Twitter" [ref=e452] [cursor=pointer]:
+              - /url: https://twitter.com/
+              - img [ref=e453]
+          - listitem [ref=e455]:
+            - link "YouTube" [ref=e456] [cursor=pointer]:
+              - /url: https://youtube.com/
+              - img [ref=e457]
+      - generic [ref=e460]:
+        - heading "Get in touch" [level=3] [ref=e461]
+        - list [ref=e462]:
+          - listitem [ref=e463]:
+            - img [ref=e464]
+            - link "+1 (555) 014-0190" [ref=e466] [cursor=pointer]:
+              - /url: tel:+1(555)014-0190
+          - listitem [ref=e467]:
+            - img [ref=e468]
+            - link "hello@wayfare.example.com" [ref=e471] [cursor=pointer]:
+              - /url: mailto:hello@wayfare.example.com
+          - listitem [ref=e472]:
+            - img [ref=e473]
+            - generic [ref=e476]: 3146 Koontz Lane, California
+      - generic [ref=e477]:
+        - heading "Field notes" [level=3] [ref=e478]
+        - paragraph [ref=e479]: One short letter a month. New trips, photo essays, no fluff.
+        - generic [ref=e480]:
+          - generic [ref=e481]:
+            - generic [ref=e482]: Email address
+            - textbox "Email address" [ref=e483]:
+              - /placeholder: you@somewhere.com
+            - button "Subscribe" [ref=e484]:
+              - img [ref=e485]
+          - status [ref=e488]: No spam. Unsubscribe anytime.
+    - generic [ref=e490]:
+      - paragraph [ref=e491]: © 2026 Wayfare. Built by Nikhil Regula.
+      - list [ref=e492]:
+        - listitem [ref=e493]:
+          - link "Privacy" [ref=e494] [cursor=pointer]:
+            - /url: /privacy
+        - listitem [ref=e495]:
+          - link "Terms" [ref=e496] [cursor=pointer]:
+            - /url: /terms
+        - listitem [ref=e497]:
+          - link "FAQ" [ref=e498] [cursor=pointer]:
+            - /url: /contact
+  - button "Back to top":
+    - img
+  - button "Open Next.js Dev Tools" [ref=e504] [cursor=pointer]:
+    - img [ref=e505]
+  - alert [ref=e508]

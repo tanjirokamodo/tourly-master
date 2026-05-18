@@ -1,0 +1,267 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=e4]:
+      - link "Wayfare — home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e9]: wayfare
+      - navigation "Primary" [ref=e10]:
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link "Home" [ref=e13] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e14]:
+            - link "Tours" [ref=e15] [cursor=pointer]:
+              - /url: /tours
+          - listitem [ref=e16]:
+            - link "Destinations" [ref=e17] [cursor=pointer]:
+              - /url: /#destinations
+          - listitem [ref=e18]:
+            - link "Journal" [ref=e19] [cursor=pointer]:
+              - /url: /journal
+          - listitem [ref=e20]:
+            - link "About" [ref=e21] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e22]:
+            - link "Contact" [ref=e23] [cursor=pointer]:
+              - /url: /contact
+      - generic [ref=e24]:
+        - button "Switch to dark mode" [ref=e25]:
+          - img [ref=e495]
+        - link "Book a trip" [ref=e27] [cursor=pointer]:
+          - /url: /tours
+  - main [ref=e28]:
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - paragraph [ref=e32]: The catalogue
+        - heading "All tours" [level=1] [ref=e33]
+        - paragraph [ref=e34]: 3 trips matching your filters. Use the controls below to narrow by continent, price, duration, difficulty, or month.
+      - generic [ref=e35]:
+        - complementary "Filters" [ref=e36]:
+          - generic [ref=e37]:
+            - generic [ref=e38]:
+              - heading "Filters" [level=2] [ref=e39]
+              - button "Clear all (1)" [ref=e507]:
+                - img [ref=e508]
+                - text: Clear all (1)
+            - generic [ref=e40]:
+              - paragraph [ref=e41]: Search
+              - searchbox "Patagonia, ryokan…" [ref=e42]
+            - generic [ref=e43]:
+              - paragraph [ref=e44]: Continent
+              - generic [ref=e45]:
+                - button "Africa" [ref=e46]
+                - button "Asia" [active] [pressed] [ref=e47]
+                - button "Europe" [ref=e48]
+                - button "North America" [ref=e49]
+                - button "Oceania" [ref=e50]
+                - button "South America" [ref=e51]
+            - generic [ref=e52]:
+              - paragraph [ref=e53]: Max price · $any
+              - slider "Maximum price" [ref=e54]: "4000"
+            - generic [ref=e55]:
+              - paragraph [ref=e56]: Difficulty
+              - generic [ref=e57]:
+                - button "Easy" [ref=e58]
+                - button "Moderate" [ref=e59]
+                - button "Challenging" [ref=e60]
+            - generic [ref=e61]:
+              - paragraph [ref=e62]: Best month
+              - generic [ref=e63]:
+                - button "Jan" [ref=e64]
+                - button "Feb" [ref=e65]
+                - button "Mar" [ref=e66]
+                - button "Apr" [ref=e67]
+                - button "May" [ref=e68]
+                - button "Jun" [ref=e69]
+                - button "Jul" [ref=e70]
+                - button "Aug" [ref=e71]
+                - button "Sep" [ref=e72]
+                - button "Oct" [ref=e73]
+                - button "Nov" [ref=e74]
+                - button "Dec" [ref=e75]
+            - generic [ref=e76]:
+              - paragraph [ref=e77]: Sort by
+              - combobox [ref=e78]:
+                - option "Featured" [selected]
+                - option "Price · low to high"
+                - option "Price · high to low"
+                - option "Rating · best first"
+                - option "Duration · short first"
+        - list [ref=e79]:
+          - listitem [ref=e80]:
+            - article [ref=e81]:
+              - link "Maldives Atoll Escape Asia" [ref=e82] [cursor=pointer]:
+                - /url: /tours/maldives-atoll-escape
+                - img "Maldives Atoll Escape" [ref=e83]
+                - generic [ref=e84]: Asia
+              - generic [ref=e85]:
+                - generic [ref=e86]:
+                  - generic "Rated 4.9 out of 5" [ref=e88]:
+                    - img [ref=e89]
+                    - img [ref=e91]
+                    - img [ref=e93]
+                    - img [ref=e95]
+                    - img [ref=e97]
+                  - generic [ref=e99]: "4.9"
+                  - generic [ref=e100]: ·
+                  - generic [ref=e101]: 64 reviews
+                - heading "Maldives Atoll Escape" [level=3] [ref=e102]:
+                  - link "Maldives Atoll Escape" [ref=e103] [cursor=pointer]:
+                    - /url: /tours/maldives-atoll-escape
+                - paragraph [ref=e104]: Drift between uninhabited atolls on a small-group catamaran with daily snorkel drops and bioluminescent night swims.
+                - list [ref=e105]:
+                  - listitem [ref=e106]:
+                    - img [ref=e107]
+                    - text: 7D / 6N
+                  - listitem [ref=e110]:
+                    - img [ref=e111]
+                    - text: max 10
+                  - listitem [ref=e116]:
+                    - img [ref=e117]
+                    - text: Maldives
+                - generic [ref=e120]:
+                  - paragraph [ref=e121]:
+                    - generic [ref=e122]: $1,980
+                    - text: / person
+                  - link "View trip" [ref=e123] [cursor=pointer]:
+                    - /url: /tours/maldives-atoll-escape
+          - listitem [ref=e212]:
+            - article [ref=e213]:
+              - link "Kyoto Temple Loop Asia" [ref=e214] [cursor=pointer]:
+                - /url: /tours/kyoto-temple-loop
+                - img "Kyoto Temple Loop" [ref=e215]
+                - generic [ref=e216]: Asia
+              - generic [ref=e217]:
+                - generic [ref=e218]:
+                  - generic "Rated 4.9 out of 5" [ref=e220]:
+                    - img [ref=e221]
+                    - img [ref=e223]
+                    - img [ref=e225]
+                    - img [ref=e227]
+                    - img [ref=e229]
+                  - generic [ref=e231]: "4.9"
+                  - generic [ref=e232]: ·
+                  - generic [ref=e233]: 52 reviews
+                - heading "Kyoto Temple Loop" [level=3] [ref=e234]:
+                  - link "Kyoto Temple Loop" [ref=e235] [cursor=pointer]:
+                    - /url: /tours/kyoto-temple-loop
+                - paragraph [ref=e236]: Six days walking the eastern temple trail in spring, with two ryokan stays and a tea ceremony in a 400-year-old machiya.
+                - list [ref=e237]:
+                  - listitem [ref=e238]:
+                    - img [ref=e239]
+                    - text: 6D / 5N
+                  - listitem [ref=e242]:
+                    - img [ref=e243]
+                    - text: max 8
+                  - listitem [ref=e248]:
+                    - img [ref=e249]
+                    - text: Japan
+                - generic [ref=e252]:
+                  - paragraph [ref=e253]:
+                    - generic [ref=e254]: $2,890
+                    - text: / person
+                  - link "View trip" [ref=e255] [cursor=pointer]:
+                    - /url: /tours/kyoto-temple-loop
+          - listitem [ref=e388]:
+            - article [ref=e389]:
+              - 'link "Vietnam: Coast to Mountains Asia" [ref=e390] [cursor=pointer]':
+                - /url: /tours/vietnam-coast-to-mountains
+                - 'img "Vietnam: Coast to Mountains" [ref=e391]'
+                - generic [ref=e392]: Asia
+              - generic [ref=e393]:
+                - generic [ref=e394]:
+                  - generic "Rated 4.6 out of 5" [ref=e396]:
+                    - img [ref=e397]
+                    - img [ref=e399]
+                    - img [ref=e401]
+                    - img [ref=e403]
+                    - img [ref=e405]
+                  - generic [ref=e407]: "4.6"
+                  - generic [ref=e408]: ·
+                  - generic [ref=e409]: 71 reviews
+                - 'heading "Vietnam: Coast to Mountains" [level=3] [ref=e410]':
+                  - 'link "Vietnam: Coast to Mountains" [ref=e411] [cursor=pointer]':
+                    - /url: /tours/vietnam-coast-to-mountains
+                - paragraph [ref=e412]: From Hoi An's lantern-lit old town to the rice terraces of Sapa, with a slow train ride between them.
+                - list [ref=e413]:
+                  - listitem [ref=e414]:
+                    - img [ref=e415]
+                    - text: 8D / 7N
+                  - listitem [ref=e418]:
+                    - img [ref=e419]
+                    - text: max 12
+                  - listitem [ref=e424]:
+                    - img [ref=e425]
+                    - text: Vietnam
+                - generic [ref=e428]:
+                  - paragraph [ref=e429]:
+                    - generic [ref=e430]: $1,580
+                    - text: / person
+                  - link "View trip" [ref=e431] [cursor=pointer]:
+                    - /url: /tours/vietnam-coast-to-mountains
+  - contentinfo [ref=e432]:
+    - generic [ref=e433]:
+      - generic [ref=e434]:
+        - link "Wayfare — home" [ref=e435] [cursor=pointer]:
+          - /url: /
+          - img [ref=e436]
+          - generic [ref=e439]: wayfare
+        - paragraph [ref=e440]: Wayfare curates small-group journeys to lesser-known corners of the world. Browse hand-picked tours, build a wishlist, and start planning.
+        - list [ref=e441]:
+          - listitem [ref=e442]:
+            - link "Instagram" [ref=e443] [cursor=pointer]:
+              - /url: https://instagram.com/
+              - img [ref=e444]
+          - listitem [ref=e447]:
+            - link "Twitter" [ref=e448] [cursor=pointer]:
+              - /url: https://twitter.com/
+              - img [ref=e449]
+          - listitem [ref=e451]:
+            - link "YouTube" [ref=e452] [cursor=pointer]:
+              - /url: https://youtube.com/
+              - img [ref=e453]
+      - generic [ref=e456]:
+        - heading "Get in touch" [level=3] [ref=e457]
+        - list [ref=e458]:
+          - listitem [ref=e459]:
+            - img [ref=e460]
+            - link "+1 (555) 014-0190" [ref=e462] [cursor=pointer]:
+              - /url: tel:+1(555)014-0190
+          - listitem [ref=e463]:
+            - img [ref=e464]
+            - link "hello@wayfare.example.com" [ref=e467] [cursor=pointer]:
+              - /url: mailto:hello@wayfare.example.com
+          - listitem [ref=e468]:
+            - img [ref=e469]
+            - generic [ref=e472]: 3146 Koontz Lane, California
+      - generic [ref=e473]:
+        - heading "Field notes" [level=3] [ref=e474]
+        - paragraph [ref=e475]: One short letter a month. New trips, photo essays, no fluff.
+        - generic [ref=e476]:
+          - generic [ref=e477]:
+            - generic [ref=e478]: Email address
+            - textbox "Email address" [ref=e479]:
+              - /placeholder: you@somewhere.com
+            - button "Subscribe" [ref=e480]:
+              - img [ref=e481]
+          - status [ref=e484]: No spam. Unsubscribe anytime.
+    - generic [ref=e486]:
+      - paragraph [ref=e487]: © 2026 Wayfare. Built by Nikhil Regula.
+      - list [ref=e488]:
+        - listitem [ref=e489]:
+          - link "Privacy" [ref=e490] [cursor=pointer]:
+            - /url: /privacy
+        - listitem [ref=e491]:
+          - link "Terms" [ref=e492] [cursor=pointer]:
+            - /url: /terms
+        - listitem [ref=e493]:
+          - link "FAQ" [ref=e494] [cursor=pointer]:
+            - /url: /contact
+  - button "Back to top":
+    - img
+  - button "Open Next.js Dev Tools" [ref=e502] [cursor=pointer]:
+    - img [ref=e503]
+  - alert [ref=e506]

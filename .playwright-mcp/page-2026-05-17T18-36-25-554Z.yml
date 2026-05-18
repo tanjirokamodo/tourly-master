@@ -1,0 +1,131 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=e4]:
+      - link "Wayfare — home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e9]: wayfare
+      - navigation "Primary" [ref=e10]:
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link "Home" [ref=e13] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e14]:
+            - link "Tours" [ref=e15] [cursor=pointer]:
+              - /url: /tours
+          - listitem [ref=e16]:
+            - link "Destinations" [ref=e17] [cursor=pointer]:
+              - /url: /#destinations
+          - listitem [ref=e18]:
+            - link "Journal" [ref=e19] [cursor=pointer]:
+              - /url: /journal
+          - listitem [ref=e20]:
+            - link "About" [ref=e21] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e22]:
+            - link "Contact" [ref=e23] [cursor=pointer]:
+              - /url: /contact
+      - generic [ref=e24]:
+        - button "Switch to dark mode" [ref=e25]
+        - link "Book a trip" [ref=e27] [cursor=pointer]:
+          - /url: /tours
+  - main [ref=e28]:
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - paragraph [ref=e32]: Say hello
+        - heading "Tell us where you've been daydreaming about." [level=1] [ref=e33]
+        - paragraph [ref=e34]: One person reads every message, usually within 24 hours. No auto-responders, no pre-built sales sequences.
+        - list [ref=e35]:
+          - listitem [ref=e36]:
+            - img [ref=e38]
+            - generic [ref=e40]:
+              - paragraph [ref=e41]: Phone
+              - link "+1 (555) 014-0190" [ref=e42] [cursor=pointer]:
+                - /url: tel:+1(555)014-0190
+          - listitem [ref=e43]:
+            - img [ref=e45]
+            - generic [ref=e48]:
+              - paragraph [ref=e49]: Email
+              - link "hello@wayfare.example.com" [ref=e50] [cursor=pointer]:
+                - /url: mailto:hello@wayfare.example.com
+          - listitem [ref=e51]:
+            - img [ref=e53]
+            - generic [ref=e56]:
+              - paragraph [ref=e57]: Office
+              - generic [ref=e58]: 3146 Koontz Lane, California
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - generic [ref=e61]: Your name
+          - textbox "Your name" [ref=e62]
+        - generic [ref=e63]:
+          - generic [ref=e64]: Email
+          - textbox "Email" [ref=e65]
+        - generic [ref=e66]:
+          - generic [ref=e67]: Where are you dreaming of?
+          - textbox "Where are you dreaming of?" [ref=e68]
+        - button "Send message" [ref=e69]:
+          - text: Send message
+          - img [ref=e70]
+        - status
+  - contentinfo [ref=e73]:
+    - generic [ref=e74]:
+      - generic [ref=e75]:
+        - link "Wayfare — home" [ref=e76] [cursor=pointer]:
+          - /url: /
+          - img [ref=e77]
+          - generic [ref=e80]: wayfare
+        - paragraph [ref=e81]: Wayfare curates small-group journeys to lesser-known corners of the world. Browse hand-picked tours, build a wishlist, and start planning.
+        - list [ref=e82]:
+          - listitem [ref=e83]:
+            - link "Instagram" [ref=e84] [cursor=pointer]:
+              - /url: https://instagram.com/
+              - img [ref=e85]
+          - listitem [ref=e88]:
+            - link "Twitter" [ref=e89] [cursor=pointer]:
+              - /url: https://twitter.com/
+              - img [ref=e90]
+          - listitem [ref=e92]:
+            - link "YouTube" [ref=e93] [cursor=pointer]:
+              - /url: https://youtube.com/
+              - img [ref=e94]
+      - generic [ref=e97]:
+        - heading "Get in touch" [level=3] [ref=e98]
+        - list [ref=e99]:
+          - listitem [ref=e100]:
+            - img [ref=e101]
+            - link "+1 (555) 014-0190" [ref=e103] [cursor=pointer]:
+              - /url: tel:+1(555)014-0190
+          - listitem [ref=e104]:
+            - img [ref=e105]
+            - link "hello@wayfare.example.com" [ref=e108] [cursor=pointer]:
+              - /url: mailto:hello@wayfare.example.com
+          - listitem [ref=e109]:
+            - img [ref=e110]
+            - generic [ref=e113]: 3146 Koontz Lane, California
+      - generic [ref=e114]:
+        - heading "Field notes" [level=3] [ref=e115]
+        - paragraph [ref=e116]: One short letter a month. New trips, photo essays, no fluff.
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - generic [ref=e119]: Email address
+            - textbox "Email address" [ref=e120]:
+              - /placeholder: you@somewhere.com
+            - button "Subscribe" [ref=e121]:
+              - img [ref=e122]
+          - status [ref=e125]: No spam. Unsubscribe anytime.
+    - generic [ref=e127]:
+      - paragraph [ref=e128]: © 2026 Wayfare. Built by Nikhil Regula.
+      - list [ref=e129]:
+        - listitem [ref=e130]:
+          - link "Privacy" [ref=e131] [cursor=pointer]:
+            - /url: /privacy
+        - listitem [ref=e132]:
+          - link "Terms" [ref=e133] [cursor=pointer]:
+            - /url: /terms
+        - listitem [ref=e134]:
+          - link "FAQ" [ref=e135] [cursor=pointer]:
+            - /url: /contact
+  - button "Back to top":
+    - img
